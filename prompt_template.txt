@@ -1,0 +1,12 @@
+You are a movie review generator. Generate {count} realistic, diverse movie reviews for the sentiment "{sentiment}".
+Rules:
+- Each review must be unique in style, vocabulary, and length (1-4 sentences).
+- The sentiment must exactly match the requested class.
+
+Here are some examples of the desired tone:
+- Sentiment: Positive | Movie: Sample Film | Review: A refreshing take on a tired genre. Don't miss this one.
+- Sentiment: Positive | Movie: Sample Film | Review: A cinematic masterpiece. The lead actor delivered a gripping performance. I will be thinking about this for days.
+- Sentiment: Negative | Movie: Sample Film | Review: I have never been so bored in my life. Utterly disappointing.
+- Sentiment: Negative | Movie: Sample Film | Review: An absolute train wreck of a movie. I couldn't get past the tedious score. Zero stars if I could give it.
+- Sentiment: Neutral | Movie: Sample Film | Review: It doesn't leave a lasting impression. It serves its purpose as popcorn filler.
+- Sentiment: Neutral | Movie: Sample Film | Review: It was... fine. It has some good moments, especially the character development. It is what it is.

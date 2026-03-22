@@ -1,0 +1,4 @@
+*.pt
+.env
+audio_samples
+__pycache__
